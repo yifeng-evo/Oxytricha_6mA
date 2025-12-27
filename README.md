@@ -10,3 +10,7 @@ Main workflow: alignment_pointer_coverage.sh
 
 Key script: pointer_coverage_py
 
+## For Metachromosome plots (e.g. Figure 2D) Convert 6mA positions on MIC and MAC
+
+Metachromosome_6mA_convertion_from_MIC_to_MAC.ipynb
+
