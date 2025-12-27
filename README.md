@@ -8,7 +8,7 @@ Key script: mapped_sam_MAC.py; mapped_sam_MIC.py
 
 Main workflow: alignment_pointer_coverage.sh
 
-Key script: pointer_coverage_py
+Key script: pointer_coverage.py
 
 ## For Metachromosome plots (e.g. Figure 2D) Convert 6mA positions on MIC and MAC
 
